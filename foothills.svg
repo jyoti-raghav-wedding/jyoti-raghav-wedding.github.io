@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210">
+  <defs>
+    <linearGradient id="ridge" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#b6bfaa"/><stop offset="1" stop-color="#d6d5aa"/>
+    </linearGradient>
+    <linearGradient id="water" x2="1" y2="0">
+      <stop stop-color="#bbcab4"/><stop offset=".55" stop-color="#f6deb1"/><stop offset="1" stop-color="#adc6b7"/>
+    </linearGradient>
+    <g id="bloom">
+      <path d="M0-12q4-4 7 0 6-1 6 5 5 3 2 7 3 5-2 8-1 6-7 5-4 5-8 1-6 2-8-4-7-1-5-7-4-4 0-8-1-6 5-7 4-5 10 0Z" fill="#db9144" stroke="#b87740" stroke-width="1"/>
+      <g fill="none" stroke="#a76332" stroke-linecap="round" stroke-width="1.15">
+        <path d="M-11-3q3-5 6-3 3-4 6-2m3 0q5-1 5 4 4 2 1 4M-11 3q1 4 5 4 2 4 6 2m4 0q4 0 5-4"/>
+        <path d="M-6 0q0-4 4-3 3-3 5 0 4 0 3 4-2 3-5 2-4 1-4-2m3-1 2-1"/>
+      </g>
+      <path d="m-8-8 3-1m6-1 2 1m5 11 2-1" fill="none" stroke="#f8c46b" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g id="sprig" fill="#90966b" stroke="#788461" stroke-width="1" stroke-linejoin="round">
+      <path d="M0 0Q-7-25 5-49" fill="none"/>
+      <path d="M-1-8q-13-3-15-14 12 4 15 14Zm-1-9q10-2 15-13-11 2-15 13Zm2-9q-10-5-9-15 9 5 9 15Zm1-6q10-2 13-11-10 2-13 11Zm2-7q-4-9 4-18 2 9-4 18Z"/>
+    </g>
+    <g id="marigolds">
+      <g fill="none" stroke="#7d815e" stroke-width="1.8">
+        <path d="M0 0q3-55-23-98M-3-32Q17-57 22-78M-3-23q-21-19-40-27"/>
+      </g>
+      <use href="#sprig" transform="translate(-2 -26) rotate(-39) scale(.9)"/>
+      <use href="#sprig" transform="translate(2 -17) rotate(47)"/>
+      <use href="#sprig" transform="translate(-10 -61) rotate(27) scale(.56)"/>
+      <use href="#bloom" transform="translate(-23 -98) rotate(-16)"/>
+      <use href="#bloom" transform="translate(23 -80) scale(.76)"/>
+      <use href="#bloom" transform="translate(-43 -51) rotate(24) scale(.64)"/>
+    </g>
+    <path id="arch" d="M0 0v-44h33V0h-4v-18q0-5-4-5 0-5-5-5-1-5-4-7-3 2-4 7-5 0-5 5-4 0-4 5V0Z"/>
+  </defs>
+  <circle cx="783" cy="96" r="29" fill="#eab377" opacity=".53"/>
+  <path d="M0 75 37 53q13-9 24-3l29 13 40-28q8-6 17-2l34 14 29-8 42 17 42-11 40 14 39-5 50 21 44-12 40 11 50-8 65 25 37-6 47 12 39-10 45 8 64-34 40 9 44-27q8-5 16-2l42 19 43-16 32 8 31-20 27 9 35-24 35 13 47-26v179H0Z" fill="#e6c6a9"/>
+  <path d="M0 98q33-27 53-18l38 12 56-23 42 14 34-8 68 26 37-7 49 17 43-4 49 16 73-25 35 7 48-21 61 24 31-5 43 14 42-13 37 4 60-25 44 14 66-29 44 13 39-9 52 17 66-21 40 13 50-23 40 11v132H0Z" fill="url(#ridge)"/>
+  <path d="M0 120q70-17 126 2t106 1q48-8 94 13t102 5q69-20 136 2t133 0q80-23 133-3t124-3q67-26 128-7t118-2v82H0Z" fill="#e2d5a8"/>
+  <path d="M0 155q91-26 160-11 83 19 157 12 102-10 175 6 93 18 179-4 75-20 157-14 110 6 196-17 90-20 176-8v91H0Z" fill="#b9bc8f"/>
+  <path d="M0 175q116-22 237-5 115 16 233 4 131-13 228-14 101-1 177 7 116 11 185-6l140-13v62H0Z" fill="url(#water)"/>
+  <g fill="none" stroke="#fdf2d6" stroke-width="2" stroke-linecap="round" opacity=".85">
+    <path d="M132 183h47m13 3h16m99-8h88m48 13h78m49-7h29m34-15h83m13 4h26m47 12h61m52 8h79m68-12h97"/>
+  </g>
+  <g fill="none" stroke="#878663" opacity=".8" stroke-linecap="round">
+    <path d="M173 78q5-2 9 3 1-6 7-7m8 6q4-2 6 1 2-4 6-5m599-20q5-1 8 4 3-5 8-4"/>
+  </g>
+  <g transform="translate(1004 162)" stroke="#a07658" stroke-width="1.35" stroke-linejoin="round">
+    <path d="M-38 8H78v5H-46v5H86v5H-54v6h150v5H-66v6h172v6H-76v8h272V8Z" fill="#d2af8a"/>
+    <path d="M-34 5H73v5H-34Zm4-5h99v5h-99Z" fill="#deb792"/>
+    <g fill="#e8c29a"><use href="#arch" x="-29"/><use href="#arch" x="3"/><use href="#arch" x="35"/></g>
+    <path d="M-36-44H75l-5-6H-31Zm-4-6H79q-14-2-22-9h-76q-8 7-21 9Z" fill="#cc9474"/>
+    <path d="M-18-59q-4-11 8-20 12-6 26-18l4-7 4 7q12 12 25 18 12 9 8 20Z" fill="#e5b28a"/>
+    <path d="M-11-59q-4-14 18-27m44 27q2-12-17-26M6-59q-4-15 11-32m18 32q3-14-10-31" fill="none"/>
+    <path d="M15-98h10m-9-3h8m-7-4q-1-4 3-6 4 2 3 6Zm3-7v-7" fill="#d2a076" stroke-linecap="round"/>
+    <path d="M85 17h87v4H85m12 6h80m-67 9h74m-60 9h61" fill="none"/>
+  </g>
+  <path d="M0 187q54-5 93 7t96 9q56-4 103 7H0Zm1200-1q-42 2-77 12t-83 12h160Z" fill="#9ba17c"/>
+  <use href="#marigolds" transform="translate(58 216) rotate(-9)"/>
+  <use href="#marigolds" transform="translate(89 218) rotate(24) scale(.62)"/>
+  <use href="#sprig" transform="translate(17 215) rotate(-22) scale(1.05)"/>
+  <use href="#marigolds" transform="translate(1165 219) rotate(15) scale(.83)"/>
+</svg>

@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Raghav and Jyoti//Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Raghav & Jyoti Wedding
+BEGIN:VEVENT
+UID:haldi-2027@raghav-jyoti-wedding
+DTSTAMP:20261204T000000Z
+DTSTART:20270126T043000Z
+DTEND:20270126T073000Z
+SUMMARY:Raghav & Jyoti: Haldi
+LOCATION:Gupta Residence\, House No. 1342\, Bharat Nagar\, Kalka
+  (near Jassal Clinic)
+DESCRIPTION:Haldi at the Guptas' residence.
+URL:https://maps.app.goo.gl/NjKKW9NY3q7jwmcd9
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Haldi tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dj-2027@raghav-jyoti-wedding
+DTSTAMP:20261204T000000Z
+DTSTART:20270126T133000Z
+DTEND:20270126T183000Z
+SUMMARY:Raghav & Jyoti: DJ Night & Dinner
+LOCATION:Gupta Residence\, House No. 1342\, Bharat Nagar\, Kalka
+  (near Jassal Clinic)
+DESCRIPTION:DJ Night and dinner at the Guptas' residence.
+URL:https://maps.app.goo.gl/NjKKW9NY3q7jwmcd9
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:DJ Night & Dinner tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:baraat-2027@raghav-jyoti-wedding
+DTSTAMP:20261204T000000Z
+DTSTART:20270127T123000Z
+DTEND:20270127T143000Z
+SUMMARY:Raghav & Jyoti: Departure of the Baraat
+DESCRIPTION:The procession sets off for Sohi Banquet in Zirakpur.
+URL:https://maps.app.goo.gl/bHjhviqGZkgADJ9w6
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Baraat tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-2027@raghav-jyoti-wedding
+DTSTAMP:20261204T000000Z
+DTSTART:20270127T143000Z
+DTEND:20270127T183000Z
+SUMMARY:Raghav & Jyoti: Wedding Dinner
+LOCATION:Sohi Banquet\, Zirakpur (near Paras Downtown Square Mall)
+DESCRIPTION:Wedding dinner at Sohi Banquet.
+URL:https://maps.app.goo.gl/bHjhviqGZkgADJ9w6
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Wedding Dinner tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pheras-2027@raghav-jyoti-wedding
+DTSTAMP:20261204T000000Z
+DTSTART:20270127T183000Z
+DTEND:20270127T213000Z
+SUMMARY:Raghav & Jyoti: Pheras
+LOCATION:Sohi Banquet\, Zirakpur (near Paras Downtown Square Mall)
+DESCRIPTION:The pheras begin as 27 January turns to 28 January in India.
+URL:https://maps.app.goo.gl/bHjhviqGZkgADJ9w6
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Pheras tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
